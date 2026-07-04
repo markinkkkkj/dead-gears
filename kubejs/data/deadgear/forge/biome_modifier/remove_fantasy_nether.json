@@ -1,0 +1,14 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": "#minecraft:is_nether",
+  "entity_types": [
+    "alexsmobs:bone_serpent",
+    "alexsmobs:soul_vulture",
+    "alexsmobs:warped_mosco",
+    "alexsmobs:warped_toad",
+    "alexsmobs:tusklin",
+    "alexsmobs:laviathan",
+    "alexsmobs:gust",
+    "alexsmobs:guster"
+  ]
+}

@@ -1,0 +1,19 @@
+# Launcher metadata (local, not portable)
+.curseclient
+minecraftinstance.json
+profileImage/
+
+# Mod jars (large binaries, redistributable — reinstall via manifest/CurseForge)
+mods/
+
+# Resource packs (large binaries; unignore specific custom packs if needed)
+resourcepacks/
+
+# Worlds, logs, crash reports
+saves/
+logs/
+crash-reports/
+screenshots/
+
+# Misc
+*.log

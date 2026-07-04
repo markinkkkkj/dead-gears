@@ -1,0 +1,18 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": "#minecraft:is_end",
+  "entity_types": [
+    "alexsmobs:endergrade",
+    "alexsmobs:enderiophage",
+    "alexsmobs:farseer",
+    "alexsmobs:flutter",
+    "alexsmobs:cosmaw",
+    "alexsmobs:cosmic_cod",
+    "alexsmobs:mimicube",
+    "alexsmobs:rocky_roller",
+    "alexsmobs:spectre",
+    "alexsmobs:straddler",
+    "alexsmobs:stradpole",
+    "alexsmobs:void_worm"
+  ]
+}

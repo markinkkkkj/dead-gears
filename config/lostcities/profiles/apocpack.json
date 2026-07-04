@@ -1,0 +1,13 @@
+{
+  "inherit": "default",
+  "cities": {
+    "cityChance": 0.0012,
+    "cityThreshold": 0.50,
+    "cityMaxRadius": 280,
+    "cityMinRadius": 120
+  },
+  "lostcity": {
+    "railwaysCanEnd": false
+  },
+  "public": true
+}
