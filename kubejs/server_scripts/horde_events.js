@@ -61,19 +61,39 @@ ItemEvents.rightClicked(event => {
   })
 })
 
-// --- 3) Recompensa por sobreviver uma noite inteira -----------------
-// Toda vez que amanhece, jogadores ganham um buff curto (regen + speed).
+// --- 3) Contador de dias + recompensa por sobreviver a noite --------
+// Rastreia o dia pelo dayTime (avança ao dormir, diferente do gameTime),
+// guardado em persistentData — assim /time set e dormir não quebram a
+// detecção de amanhecer como o `time % 24000` antigo quebrava.
+// A horda do The Hordes vem a cada 15±3 dias (hordes-common.toml), então
+// a partir do dia 12 do ciclo o aviso muda de tom.
 
 ServerEvents.tick(event => {
-  const overworld = event.server.overworld()
-  // Detectar transição 23999 -> 0 (amanhecer). 24000 = dia em ticks.
-  if (overworld.time % 24000 === 0 && overworld.time > 0) {
-    event.server.players.forEach(p => {
-      p.tell(Text.gold('☀ Você sobreviveu a mais uma noite.'))
-      p.potionEffects.add('minecraft:regeneration', 200, 1) // 10s, II
-      p.potionEffects.add('minecraft:speed', 400, 0)        // 20s, I
-    })
+  const server = event.server
+  if (server.tickCount % 100 !== 0) return // checa a cada ~5s
+
+  // 'time query day' devolve o dia como resultado do comando — API vanilla,
+  // não depende de métodos que o wrapper do KubeJS não expõe (getGameTime
+  // dava TypeError a cada tick).
+  const day = server.runCommandSilent('time query day') + 1
+  const data = server.persistentData
+
+  if (!data.contains('apocpack_day')) {
+    data.putInt('apocpack_day', day)
+    return
   }
+  if (day <= data.getInt('apocpack_day')) return
+  data.putInt('apocpack_day', day)
+
+  const cycleDay = ((day - 1) % 15) + 1 // posição no ciclo de 15 dias da horda
+  server.players.forEach(p => {
+    p.tell(Text.gold('☀ Dia ' + day + ' — você sobreviveu a mais uma noite.'))
+    if (cycleDay >= 12) {
+      p.tell(Text.red('⚠ O ar está pesado... a horda deve chegar nos próximos dias.'))
+    }
+    p.potionEffects.add('minecraft:regeneration', 200, 1) // 10s, II
+    p.potionEffects.add('minecraft:speed', 400, 0)        // 20s, I
+  })
 })
 
 console.info('[apocpack] horde_events.js carregado')

@@ -1,0 +1,1440 @@
+{
+  "__comment": [
+    "Mobs will be able to equip items declared here",
+    "The first number is the weight while the second number is the quality",
+    "Weight is the weight of an item. Higher weight means that the item is more likely to get choosen",
+    "Quality is a modifier applied to the weight. The final weight used is weight + quality * current difficulty"
+  ],
+  "MAINHAND": {
+    "alexsmobs:skelewag_sword": [
+      2891,
+      0.7804518
+    ],
+    "alexsmobs:tendon_whip": [
+      3188,
+      0.0469
+    ],
+    "create:cardboard_sword": [
+      3592,
+      0.0064999997
+    ],
+    "immersive_weathering:ice_sickle": [
+      3562,
+      0.0095
+    ],
+    "immersiveengineering:axe_steel": [
+      2398,
+      1.41476
+    ],
+    "immersiveengineering:sword_steel": [
+      2478,
+      1.3117309
+    ],
+    "lostweapons:army_knife": [
+      3335,
+      0.0322
+    ],
+    "lostweapons:barbed_bat": [
+      3400,
+      0.0257
+    ],
+    "lostweapons:baseball_bat": [
+      3487,
+      0.016999999
+    ],
+    "lostweapons:box_cutter": [
+      3579,
+      0.0077999993
+    ],
+    "lostweapons:broken_bottle": [
+      3579,
+      0.0077999993
+    ],
+    "lostweapons:fire_axe": [
+      3213,
+      0.0444
+    ],
+    "lostweapons:glass_shiv": [
+      3413,
+      0.0244
+    ],
+    "lostweapons:hatchet": [
+      3383,
+      0.0274
+    ],
+    "lostweapons:lead_pipe": [
+      3487,
+      0.016999999
+    ],
+    "lostweapons:machete": [
+      3336,
+      0.0321
+    ],
+    "lostweapons:nail_bat": [
+      3421,
+      0.023599999
+    ],
+    "lostweapons:nail_board": [
+      3496,
+      0.0161
+    ],
+    "lostweapons:pipe": [
+      3567,
+      0.009
+    ],
+    "lostweapons:rusty_knife": [
+      3533,
+      0.012399999
+    ],
+    "lostweapons:shiv": [
+      3413,
+      0.0244
+    ],
+    "lostweapons:sledgehammer": [
+      3179,
+      0.047799997
+    ],
+    "lostweapons:survival_knife": [
+      3397,
+      0.025999999
+    ],
+    "lostweapons:tire_iron": [
+      3508,
+      0.0149
+    ],
+    "lostweapons:wooden_plank_club": [
+      3558,
+      0.009899999
+    ],
+    "lostweapons:wrench": [
+      3516,
+      0.014099999
+    ],
+    "mcore:steel_axe": [
+      852,
+      5.022479
+    ],
+    "mcore:steel_sword": [
+      939,
+      4.8356147
+    ],
+    "mcore:titanium_axe": [
+      3080,
+      0.51635593
+    ],
+    "mcore:titanium_sword": [
+      3142,
+      0.37663084
+    ],
+    "minecolonies:chiefsword": [
+      914,
+      4.889481
+    ],
+    "minecolonies:iron_scimitar": [
+      3167,
+      0.049
+    ],
+    "minecolonies:pharaoscepter": [
+      1089,
+      4.508568
+    ],
+    "minecraft:bow": [
+      1089,
+      4.508568
+    ],
+    "minecraft:crossbow": [
+      1383,
+      3.826627
+    ],
+    "minecraft:diamond_axe": [
+      852,
+      5.022479
+    ],
+    "minecraft:diamond_sword": [
+      914,
+      4.889481
+    ],
+    "minecraft:enchanted_book": [
+      2057,
+      1.8573177
+    ],
+    "minecraft:golden_axe": [
+      3513,
+      0.014399999
+    ],
+    "minecraft:golden_sword": [
+      3576,
+      0.0081
+    ],
+    "minecraft:iron_axe": [
+      3080,
+      0.51635593
+    ],
+    "minecraft:iron_sword": [
+      3167,
+      0.049
+    ],
+    "minecraft:lingering_potion{Potion:\"minecraft:harming\"}": [
+      2157,
+      1.7269388
+    ],
+    "minecraft:netherite_axe": [
+      16,
+      6.778693
+    ],
+    "minecraft:netherite_sword": [
+      86,
+      6.632802
+    ],
+    "minecraft:snowball": [
+      3107,
+      0.46844563
+    ],
+    "minecraft:splash_potion{Potion:\"minecraft:harming\"}": [
+      2157,
+      1.7269388
+    ],
+    "minecraft:stone_axe": [
+      3283,
+      0.0374
+    ],
+    "minecraft:stone_sword": [
+      3391,
+      0.026599998
+    ],
+    "minecraft:tnt": [
+      1957,
+      1.9881918
+    ],
+    "minecraft:trident": [
+      1157,
+      4.357304
+    ],
+    "minecraft:wooden_axe": [
+      3467,
+      0.019
+    ],
+    "minecraft:wooden_sword": [
+      3530,
+      0.0127
+    ],
+    "modern_structures:batlleaxe": [
+      1755,
+      2.254027
+    ],
+    "modern_structures:crowbar": [
+      3205,
+      0.045199998
+    ],
+    "modern_structures:knife": [
+      3375,
+      0.028199999
+    ],
+    "spore:infected_bow": [
+      1157,
+      4.357304
+    ],
+    "spore:infected_crossbow": [
+      1613,
+      3.0657542
+    ],
+    "spore:reaver": [
+      3082,
+      0.5130528
+    ],
+    "vehicle:hammer": [
+      3290,
+      0.0367
+    ],
+    "voidlessframework:brass_tool_axe": [
+      3299,
+      0.0358
+    ],
+    "voidlessframework:brass_tool_sword": [
+      3374,
+      0.028299998
+    ],
+    "warborn:tagilla_molot": [
+      2618,
+      1.1319785
+    ]
+  },
+  "OFFHAND": {
+    "delightful_slaughter:turtle_shield": [
+      1387,
+      1.9069918
+    ],
+    "minecraft:ender_pearl": [
+      1925,
+      1.2102311
+    ],
+    "minecraft:flint_and_steel": [
+      1897,
+      1.2461817
+    ],
+    "minecraft:lava_bucket": [
+      1525,
+      1.7269388
+    ],
+    "minecraft:shield": [
+      1603,
+      1.6255897
+    ],
+    "modern_structures:tacticshield": [
+      275,
+      4.9045377
+    ]
+  },
+  "FEET": {
+    "alexsmobs:flying_fish_boots": [
+      2950,
+      0.014099999
+    ],
+    "alexsmobs:roadrunner_boots": [
+      2388,
+      0.6972618
+    ],
+    "cold_sweat:chameleon_boots": [
+      2034,
+      1.1550616
+    ],
+    "cold_sweat:goat_fur_boots": [
+      2358,
+      0.7371201
+    ],
+    "cold_sweat:hoglin_boots": [
+      1859,
+      1.3799571
+    ],
+    "create:cardboard_boots": [
+      2874,
+      0.021699999
+    ],
+    "create:copper_diving_boots": [
+      2517,
+      0.5113901
+    ],
+    "create:netherite_diving_boots": [
+      1456,
+      1.9030677
+    ],
+    "immersiveengineering:armor_faraday_boots": [
+      2888,
+      0.020299999
+    ],
+    "immersiveengineering:armor_steel_boots": [
+      1738,
+      1.5361866
+    ],
+    "marbledsarsenal:acacia_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:azalea_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:birch_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:black_juggernaut_armor_boots": [
+      187,
+      5.2334256
+    ],
+    "marbledsarsenal:cherry_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:dark_oak_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:desert_military_armor_boots": [
+      1105,
+      2.36513
+    ],
+    "marbledsarsenal:hazmat_armor_boots": [
+      2738,
+      0.035299998
+    ],
+    "marbledsarsenal:jungle_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:mangrove_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:oak_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:olive_juggernaut_armor_boots": [
+      187,
+      5.2334256
+    ],
+    "marbledsarsenal:riot_armor_boots": [
+      1462,
+      1.8952204
+    ],
+    "marbledsarsenal:spruce_ghillie_boots": [
+      2749,
+      0.034199998
+    ],
+    "marbledsarsenal:swat_armor_boots": [
+      1462,
+      1.8952204
+    ],
+    "marbledsarsenal:winter_military_armor_boots": [
+      1105,
+      2.36513
+    ],
+    "mcore:steel_boots": [
+      1921,
+      1.3001564
+    ],
+    "mcore:titanium_boots": [
+      1253,
+      2.1695936
+    ],
+    "minecolonies:pirate_boots": [
+      1935,
+      1.2821578
+    ],
+    "minecolonies:pirate_shoes": [
+      1357,
+      2.0328007
+    ],
+    "minecolonies:plate_armor_boots": [
+      1187,
+      2.2566686
+    ],
+    "minecraft:chainmail_boots": [
+      2499,
+      0.540316
+    ],
+    "minecraft:diamond_boots": [
+      1583,
+      1.7373508
+    ],
+    "minecraft:golden_boots": [
+      2565,
+      0.4136078
+    ],
+    "minecraft:iron_boots": [
+      2251,
+      0.8764657
+    ],
+    "minecraft:leather_boots": [
+      2847,
+      0.0244
+    ],
+    "minecraft:netherite_boots": [
+      1456,
+      1.9030677
+    ],
+    "modern_structures:tactic_boots": [
+      32,
+      5.561167
+    ],
+    "spore:inf_boots": [
+      2903,
+      0.0188
+    ],
+    "spore:inf_up_boots": [
+      2876,
+      0.021499999
+    ],
+    "spore:living_boots": [
+      2903,
+      0.0188
+    ],
+    "spore:plated_boots": [
+      2849,
+      0.024199998
+    ],
+    "voidlessframework:brass_armor_armor_boots": [
+      2392,
+      0.69190335
+    ],
+    "wardrobe:desert_boots": [
+      2961,
+      0.012999999
+    ],
+    "wardrobe:jungle_boots": [
+      2947,
+      0.014399999
+    ],
+    "wardrobe:savanna_boots": [
+      2947,
+      0.014399999
+    ],
+    "wardrobe:snowy_boots": [
+      2386,
+      0.6999366
+    ],
+    "wardrobe:taiga_boots": [
+      2576,
+      0.37663084
+    ]
+  },
+  "LEGS": {
+    "alexsmobs:centipede_leggings": [
+      785,
+      3.9059477
+    ],
+    "alexsmobs:emu_leggings": [
+      2020,
+      1.173019
+    ],
+    "cold_sweat:chameleon_leggings": [
+      2045,
+      1.1409547
+    ],
+    "cold_sweat:goat_fur_leggings": [
+      2369,
+      0.7225666
+    ],
+    "cold_sweat:hoglin_leggings": [
+      1870,
+      1.3657873
+    ],
+    "create:cardboard_leggings": [
+      2874,
+      0.021699999
+    ],
+    "immersiveengineering:armor_faraday_leggings": [
+      2888,
+      0.020299999
+    ],
+    "immersiveengineering:armor_steel_leggings": [
+      1738,
+      1.5361866
+    ],
+    "marbledsarsenal:acacia_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:azalea_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:birch_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:black_juggernaut_armor_leggings": [
+      137,
+      5.3394346
+    ],
+    "marbledsarsenal:cherry_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:dark_oak_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:desert_military_armor_leggings": [
+      1064,
+      2.9412673
+    ],
+    "marbledsarsenal:hazmat_armor_leggings": [
+      2722,
+      0.0369
+    ],
+    "marbledsarsenal:jungle_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:mangrove_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:oak_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:olive_juggernaut_armor_leggings": [
+      137,
+      5.3394346
+    ],
+    "marbledsarsenal:riot_armor_leggings": [
+      1427,
+      1.9410207
+    ],
+    "marbledsarsenal:spruce_ghillie_leggings": [
+      2736,
+      0.035499997
+    ],
+    "marbledsarsenal:swat_armor_leggings": [
+      1427,
+      1.9410207
+    ],
+    "marbledsarsenal:winter_military_armor_leggings": [
+      1064,
+      2.9412673
+    ],
+    "mcore:steel_leggings": [
+      1870,
+      1.3657873
+    ],
+    "mcore:titanium_leggings": [
+      1228,
+      2.2025528
+    ],
+    "minecolonies:pirate_leggins": [
+      1935,
+      1.2821578
+    ],
+    "minecolonies:pirate_legs": [
+      1357,
+      2.0328007
+    ],
+    "minecolonies:plate_armor_legs": [
+      1187,
+      2.2566686
+    ],
+    "minecraft:chainmail_leggings": [
+      2499,
+      0.540316
+    ],
+    "minecraft:diamond_leggings": [
+      1583,
+      1.7373508
+    ],
+    "minecraft:golden_leggings": [
+      2565,
+      0.4136078
+    ],
+    "minecraft:iron_leggings": [
+      2251,
+      0.8764657
+    ],
+    "minecraft:leather_leggings": [
+      2847,
+      0.0244
+    ],
+    "minecraft:netherite_leggings": [
+      1456,
+      1.9030677
+    ],
+    "modern_structures:tactic_leggings": [
+      32,
+      5.561167
+    ],
+    "spore:inf_pants": [
+      2905,
+      0.0186
+    ],
+    "spore:inf_up_pants": [
+      2788,
+      0.030299999
+    ],
+    "spore:living_pants": [
+      2905,
+      0.0186
+    ],
+    "spore:plated_pants": [
+      2858,
+      0.0233
+    ],
+    "voidlessframework:brass_armor_armor_leggings": [
+      2392,
+      0.69190335
+    ],
+    "warborn:tagilla_leggings": [
+      1456,
+      1.9030677
+    ],
+    "wardrobe:desert_leggings": [
+      2961,
+      0.012999999
+    ],
+    "wardrobe:entertainer_leggings": [
+      2962,
+      0.0128999995
+    ],
+    "wardrobe:jungle_leggings": [
+      2947,
+      0.014399999
+    ],
+    "wardrobe:savanna_leggings": [
+      2947,
+      0.014399999
+    ],
+    "wardrobe:snowy_leggings": [
+      2386,
+      0.6999366
+    ],
+    "wardrobe:taiga_leggings": [
+      2576,
+      0.37663084
+    ]
+  },
+  "CHEST": {
+    "alexsmobs:crocodile_chestplate": [
+      1790,
+      1.4444326
+    ],
+    "alexsmobs:rocky_chestplate": [
+      1869,
+      1.3426114
+    ],
+    "alexsmobs:tarantula_hawk_elytra": [
+      2217,
+      0.89580816
+    ],
+    "alexsmobs:unsettling_kimono": [
+      2440,
+      0.59963983
+    ],
+    "cold_sweat:chameleon_chestplate": [
+      2030,
+      1.1358255
+    ],
+    "cold_sweat:goat_fur_chestplate": [
+      2354,
+      0.7172579
+    ],
+    "cold_sweat:hoglin_chestplate": [
+      1855,
+      1.360636
+    ],
+    "create:cardboard_chestplate": [
+      2855,
+      0.021699999
+    ],
+    "create:copper_backtank": [
+      2498,
+      0.5113901
+    ],
+    "create:netherite_backtank": [
+      1437,
+      1.9030677
+    ],
+    "immersiveengineering:armor_faraday_chestplate": [
+      2869,
+      0.020299999
+    ],
+    "immersiveengineering:armor_steel_chestplate": [
+      1719,
+      1.5361866
+    ],
+    "marbledsarsenal:acacia_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:azalea_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:birch_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:black_juggernaut_armor_chestplate": [
+      118,
+      5.3394346
+    ],
+    "marbledsarsenal:black_plate_carrier_heavy": [
+      1602,
+      1.6879226
+    ],
+    "marbledsarsenal:black_plate_carrier_light": [
+      1929,
+      1.2654512
+    ],
+    "marbledsarsenal:cherry_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:dark_oak_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:desert_military_armor_chestplate": [
+      1045,
+      2.9412673
+    ],
+    "marbledsarsenal:hazmat_armor_chestplate": [
+      2703,
+      0.0369
+    ],
+    "marbledsarsenal:jungle_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:mangrove_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:oak_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:olive_juggernaut_armor_chestplate": [
+      118,
+      5.3394346
+    ],
+    "marbledsarsenal:olive_plate_carrier_heavy": [
+      1602,
+      1.6879226
+    ],
+    "marbledsarsenal:olive_plate_carrier_light": [
+      1929,
+      1.2654512
+    ],
+    "marbledsarsenal:riot_armor_chestplate": [
+      1408,
+      1.9410207
+    ],
+    "marbledsarsenal:spruce_ghillie_chestplate": [
+      2717,
+      0.035499997
+    ],
+    "marbledsarsenal:swat_armor_chestplate": [
+      1408,
+      1.9410207
+    ],
+    "marbledsarsenal:winter_military_armor_chestplate": [
+      1045,
+      2.9412673
+    ],
+    "mcore:steel_chestplate": [
+      1881,
+      1.3271681
+    ],
+    "mcore:titanium_chestplate": [
+      1223,
+      2.1840923
+    ],
+    "minecolonies:pirate_chest": [
+      1338,
+      2.0328007
+    ],
+    "minecolonies:pirate_top": [
+      1916,
+      1.2821578
+    ],
+    "minecolonies:plate_armor_chest": [
+      1168,
+      2.2566686
+    ],
+    "minecraft:chainmail_chestplate": [
+      2480,
+      0.540316
+    ],
+    "minecraft:diamond_chestplate": [
+      1564,
+      1.7373508
+    ],
+    "minecraft:golden_chestplate": [
+      2546,
+      0.4136078
+    ],
+    "minecraft:iron_chestplate": [
+      2232,
+      0.8764657
+    ],
+    "minecraft:leather_chestplate": [
+      2828,
+      0.0244
+    ],
+    "minecraft:netherite_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "modern_structures:tactic_chestplate": [
+      13,
+      5.561167
+    ],
+    "spore:inf_chest": [
+      2854,
+      0.0218
+    ],
+    "spore:inf_up_chest": [
+      2756,
+      0.0316
+    ],
+    "spore:living_chest": [
+      2854,
+      0.0218
+    ],
+    "spore:plated_chest": [
+      2810,
+      0.026199998
+    ],
+    "spore:r_elytron": [
+      2844,
+      0.022799999
+    ],
+    "voidlessframework:brass_armor_armor_chestplate": [
+      2373,
+      0.69190335
+    ],
+    "warborn:beta7_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:beta7_chestplate_ash": [
+      1437,
+      1.9030677
+    ],
+    "warborn:beta7_chestplate_slate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:beta7_shoulderpads": [
+      1437,
+      1.9030677
+    ],
+    "warborn:beta7_shoulderpads_ash": [
+      1437,
+      1.9030677
+    ],
+    "warborn:beta7_shoulderpads_slate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:killa_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:mashinegunner_ru_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_mg_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_mg_chestplate_woodland": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_shoulderpads": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_shoulderpads_woodland": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_shturmovik2_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_shturmovik2_chestplate_woodland": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_shturmovik_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_shturmovik_chestplate_woodland": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_sqad_leader_backpack": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_sqad_leader_backpack_woodland": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_sqad_leader_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_sqad_leader_chestplate_woodland": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_ukr_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:nato_ukr_chestplate_woodland": [
+      1437,
+      1.9030677
+    ],
+    "warborn:razvetchik_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:ru_shoulderpads": [
+      1437,
+      1.9030677
+    ],
+    "warborn:shturmovik_ru_backpack": [
+      1437,
+      1.9030677
+    ],
+    "warborn:shturmovik_ru_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:shturmovikv2_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:squad_lider_ru_backpack": [
+      1437,
+      1.9030677
+    ],
+    "warborn:squad_lider_ru_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "warborn:tagilla_chestplate": [
+      1437,
+      1.9030677
+    ],
+    "wardrobe:broken_barrel_chestplate": [
+      2975,
+      0.009699999
+    ],
+    "wardrobe:desert_chestplate": [
+      2942,
+      0.012999999
+    ],
+    "wardrobe:entertainer_chestplate": [
+      2943,
+      0.0128999995
+    ],
+    "wardrobe:jungle_chestplate": [
+      2928,
+      0.014399999
+    ],
+    "wardrobe:savanna_chestplate": [
+      2928,
+      0.014399999
+    ],
+    "wardrobe:snowy_chestplate": [
+      2367,
+      0.6999366
+    ],
+    "wardrobe:taiga_chestplate": [
+      2557,
+      0.37663084
+    ],
+    "wardrobe:wool_vest_chestplate": [
+      3020,
+      0.0051999995
+    ]
+  },
+  "HEAD": {
+    "alexsmobs:fedora": [
+      2746,
+      0.043899998
+    ],
+    "alexsmobs:frontier_cap": [
+      2440,
+      0.75292885
+    ],
+    "alexsmobs:froststalker_helmet": [
+      2533,
+      0.62781405
+    ],
+    "alexsmobs:moose_headgear": [
+      2431,
+      0.7647448
+    ],
+    "alexsmobs:novelty_hat": [
+      2746,
+      0.043899998
+    ],
+    "alexsmobs:sombrero": [
+      2717,
+      0.0468
+    ],
+    "alexsmobs:spiked_turtle_shell": [
+      2181,
+      1.0871058
+    ],
+    "cold_sweat:chameleon_helmet": [
+      2112,
+      1.1755847
+    ],
+    "cold_sweat:goat_fur_helmet": [
+      2436,
+      0.75818443
+    ],
+    "cold_sweat:hoglin_helmet": [
+      1937,
+      1.4005771
+    ],
+    "create:cardboard_helmet": [
+      2968,
+      0.021699999
+    ],
+    "create:copper_diving_helmet": [
+      2611,
+      0.5113901
+    ],
+    "create:netherite_diving_helmet": [
+      1550,
+      1.9030677
+    ],
+    "delightful_slaughter:sniffer_skull": [
+      712,
+      4.296517
+    ],
+    "immersive_weathering:flower_crown": [
+      2825,
+      0.036
+    ],
+    "immersiveengineering:armor_faraday_helmet": [
+      2982,
+      0.020299999
+    ],
+    "immersiveengineering:armor_steel_helmet": [
+      1832,
+      1.5361866
+    ],
+    "marbledsarsenal:acacia_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:azalea_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:birch_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:black_gp5_gas_mask": [
+      2194,
+      1.07044
+    ],
+    "marbledsarsenal:black_juggernaut_armor_helmet": [
+      173,
+      5.462049
+    ],
+    "marbledsarsenal:black_military_beret": [
+      2227,
+      1.0281295
+    ],
+    "marbledsarsenal:cherry_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:cm6m_gas_mask": [
+      2194,
+      1.07044
+    ],
+    "marbledsarsenal:cm7m_gas_mask": [
+      2194,
+      1.07044
+    ],
+    "marbledsarsenal:cm8m_gas_mask": [
+      2194,
+      1.07044
+    ],
+    "marbledsarsenal:combat_helmet": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:dark_oak_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:desert_military_armor_helmet": [
+      1111,
+      3.2185726
+    ],
+    "marbledsarsenal:hazmat_armor_helmet": [
+      2799,
+      0.038599998
+    ],
+    "marbledsarsenal:helmet_cm6m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:helmet_cm7m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:helmet_cm8m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:jungle_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:mangrove_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:oak_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:olive_combat_helmet": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:olive_helmet_cm6m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:olive_helmet_cm7m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:olive_helmet_cm8m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:olive_juggernaut_armor_helmet": [
+      173,
+      5.462049
+    ],
+    "marbledsarsenal:red_military_beret": [
+      2227,
+      1.0281295
+    ],
+    "marbledsarsenal:riot_armor_helmet": [
+      1481,
+      1.9934372
+    ],
+    "marbledsarsenal:spruce_ghillie_helmet": [
+      2815,
+      0.036999997
+    ],
+    "marbledsarsenal:swat_armor_helmet": [
+      1481,
+      1.9934372
+    ],
+    "marbledsarsenal:un_combat_helmet": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:un_helmet_cm6m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:un_helmet_cm7m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:un_helmet_cm8m_gas_mask": [
+      2045,
+      1.2615967
+    ],
+    "marbledsarsenal:un_military_beret": [
+      2227,
+      1.0281295
+    ],
+    "marbledsarsenal:white_gp5_gas_mask": [
+      2194,
+      1.07044
+    ],
+    "marbledsarsenal:winter_military_armor_helmet": [
+      1111,
+      3.2185726
+    ],
+    "mcore:steel_helmet": [
+      1937,
+      1.4005771
+    ],
+    "mcore:titanium_helmet": [
+      1309,
+      2.2197032
+    ],
+    "minecolonies:build_goggles": [
+      3083,
+      0.010199999
+    ],
+    "minecolonies:pirate_cap": [
+      1451,
+      2.0328007
+    ],
+    "minecolonies:pirate_hat": [
+      2029,
+      1.2821578
+    ],
+    "minecolonies:plate_armor_helmet": [
+      1281,
+      2.2566686
+    ],
+    "minecolonies:santa_hat": [
+      13,
+      5.7987566
+    ],
+    "minecraft:chainmail_helmet": [
+      2593,
+      0.540316
+    ],
+    "minecraft:diamond_helmet": [
+      1677,
+      1.7373508
+    ],
+    "minecraft:golden_helmet": [
+      2659,
+      0.4136078
+    ],
+    "minecraft:iron_helmet": [
+      2345,
+      0.8764657
+    ],
+    "minecraft:leather_helmet": [
+      2941,
+      0.0244
+    ],
+    "minecraft:netherite_helmet": [
+      1550,
+      1.9030677
+    ],
+    "minecraft:turtle_helmet": [
+      2289,
+      0.948558
+    ],
+    "modern_structures:tactic_helmet": [
+      126,
+      5.561167
+    ],
+    "spore:gas_mask": [
+      2555,
+      0.59678036
+    ],
+    "spore:inf_helmet": [
+      2963,
+      0.0222
+    ],
+    "spore:inf_up_helmet": [
+      2804,
+      0.038099997
+    ],
+    "spore:living_helmet": [
+      2963,
+      0.0222
+    ],
+    "spore:plated_helmet": [
+      2899,
+      0.028599998
+    ],
+    "voidlessframework:brass_armor_armor_helmet": [
+      2486,
+      0.69190335
+    ],
+    "warborn:beta7_helmet": [
+      1550,
+      1.9030677
+    ],
+    "warborn:beta7_helmet_ash": [
+      1550,
+      1.9030677
+    ],
+    "warborn:beta7_helmet_slate": [
+      1550,
+      1.9030677
+    ],
+    "warborn:beta7_nvg_helmet": [
+      1550,
+      1.9030677
+    ],
+    "warborn:beta7_nvg_helmet_ash": [
+      1550,
+      1.9030677
+    ],
+    "warborn:beta7_nvg_helmet_slate": [
+      1550,
+      1.9030677
+    ],
+    "warborn:killa_helmet": [
+      1550,
+      1.9030677
+    ],
+    "warborn:nato_helmet": [
+      1550,
+      1.9030677
+    ],
+    "warborn:nato_helmet_woodland": [
+      1550,
+      1.9030677
+    ],
+    "warborn:nato_sqad_leader_helmet": [
+      1550,
+      1.9030677
+    ],
+    "warborn:nato_sqad_leader_helmet_woodland": [
+      1550,
+      1.9030677
+    ],
+    "warborn:nato_ukr_helmet": [
+      1550,
+      1.9030677
+    ],
+    "warborn:nato_ukr_helmet_woodland": [
+      1550,
+      1.9030677
+    ],
+    "warborn:ru_helmet": [
+      1550,
+      1.9030677
+    ],
+    "warborn:tagilla_helmet": [
+      1550,
+      1.9030677
+    ],
+    "wardrobe:cake_hat_helmet": [
+      2555,
+      0.59678036
+    ],
+    "wardrobe:desert_helmet": [
+      3055,
+      0.012999999
+    ],
+    "wardrobe:entertainer_helmet": [
+      3056,
+      0.0128999995
+    ],
+    "wardrobe:farmers_hat_helmet": [
+      3133,
+      0.0051999995
+    ],
+    "wardrobe:fletchers_hat_helmet": [
+      3133,
+      0.0051999995
+    ],
+    "wardrobe:fox_hat_helmet": [
+      2420,
+      0.7791448
+    ],
+    "wardrobe:hat_helmet": [
+      2555,
+      0.59678036
+    ],
+    "wardrobe:leather_top_hat_helmet": [
+      2555,
+      0.59678036
+    ],
+    "wardrobe:newsboy_cap_helmet": [
+      2555,
+      0.59678036
+    ],
+    "wardrobe:snow_fox_hat_helmet": [
+      2420,
+      0.7791448
+    ],
+    "wardrobe:snowy_helmet": [
+      2480,
+      0.6999366
+    ],
+    "wardrobe:snowy_hood_covered_helmet": [
+      3054,
+      0.013099999
+    ],
+    "wardrobe:taiga_helmet": [
+      2670,
+      0.37663084
+    ]
+  }
+}

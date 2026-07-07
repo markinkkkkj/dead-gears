@@ -12,6 +12,7 @@ const MOBS_BLOQUEADOS = [
     'minecraft:creeper',
     'minecraft:witch',
     'minecraft:enderman',
+    'minecraft:phantom',
 ]
 
 MOBS_BLOQUEADOS.forEach(mob => {
@@ -19,6 +20,10 @@ MOBS_BLOQUEADOS.forEach(mob => {
 })
 
 ServerEvents.tick(event => {
+    // Phantom não spawna por bioma e sim por insônia — desliga na regra do jogo.
+    if (event.server.tickCount === 100) {
+        event.server.runCommandSilent('gamerule doInsomnia false')
+    }
     if (event.server.tickCount % 20 !== 0) return
     const level = event.server.overworld()
     MOBS_BLOQUEADOS.forEach(mob => {

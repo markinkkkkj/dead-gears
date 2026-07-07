@@ -1,8 +1,5 @@
 type = customizablemenus
 
-net.minecraft.client.gui.screens.TitleScreen {
-}
-
 net.minecraft.client.gui.screens.OptionsScreen {
 }
 
@@ -13,5 +10,8 @@ net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen {
 }
 
 mcjty.lostcities.gui.GuiLCConfig {
+}
+
+net.minecraft.client.gui.screens.TitleScreen {
 }
 

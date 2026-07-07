@@ -17,3 +17,27 @@ screenshots/
 
 # Misc
 *.log
+
+# Backups de manutenção
+orphaned-configs-backup/
+world-backup/
+tacz_backup/
+options.txt.bak-keymap
+
+# Estado/cache de runtime dos mods (o jogo regenera)
+blueprints/
+fancymenu_data/
+journeymap/
+local/
+modernfix/
+patchouli_data.json
+rhino.local.properties
+tacz/
+usercache.json
+usernamecache.json
+downloads/
+schematics/
+trees/
+shaderpacks/
+moonlight-global-datapacks/
+datapacks/

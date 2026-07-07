@@ -1,12 +1,18 @@
 [
-	"minecraft:zombie-35-0-20",
-	"minecraft:zombie_villager-1-0-20",
-	"minecraft:zombie_horse-3-20-40",
-	"minecraft:husk-40-20-40",
-	"minecraft:drowned{HandItems:[{id:trident,Count:1}]}-3-30-40",
-	"minecraft:zoglin-3-40-40",
-	"minecraft:zombified_piglin-10-40-0",
-	"minecraft:husk-25-50-0",
-	"minecraft:zoglin{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1}]}]}-3-50-0",
-	"minecraft:zombie_horse{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1}]}]}-3-50-0"
+	"spore:inf_human-35-0-20",
+	"spore:inf_villager-8-0-30",
+	"variantsandventures:thicket-8-0-0",
+	"variantsandventures:verdant-6-10-0",
+	"spore:inf_husk-30-20-0",
+	"mutantszombies:crawler-8-10-40",
+	"spore:leaper-8-25-0",
+	"mutantszombies:blister_zombie-6-25-0",
+	"mutantszombies:split_head_zombie-6-30-0",
+	"spore:spitter-6-35-0",
+	"mutantszombies:spitter-4-40-0",
+	"spore:slasher-5-40-0",
+	"mutantszombies:zombie_brute-4-45-0",
+	"spore:brute-4-50-0",
+	"spore:howler-3-55-0",
+	"mutantszombies:rotten_mutant-2-60-0"
 ]
